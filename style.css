@@ -1,0 +1,47 @@
+body{
+    background: linear-gradient(
+        150deg,
+        #03d1ff 50%,
+        #2E3192 50%,
+        #03d1ff 50%,
+        #2E3192 100%
+    );
+    height: 80px;
+}
+.flexdiv{
+    display: flex;
+    gap: 240px;
+}
+h1{
+    font-family: Arial, Helvetica, sans-serif;
+}
+.card{
+    color: white;
+    text-align: center;
+    width: 500px;
+    padding: 25px;
+    border-radius: 20px;
+    background: rgba(255,255,255,0.2);
+    backdrop-filter: blur(15px);
+    -webkit-backdrop-filter: blur(15px);
+    border: 1px solid rgba(255,255,255,0.3);
+    box-shadow: 0 8px 32px rgba(0,0,0,0.2);
+}
+h2{
+    font-size: 38px;
+    color: white;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.icon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+p{
+    font-size: 23px;
+    font-family: Arial, Helvetica, sans-serif;
+}
+i{
+    color: white;
+    font-size: 598px;
+}
